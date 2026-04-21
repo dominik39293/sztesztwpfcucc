@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalcDevide", "CalcDevide\CalcDevide.csproj", "{C6044443-C898-4165-9A7D-10B43550DC22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalcAppTests", "CalcAppTests\CalcAppTests.csproj", "{709F2002-F551-4077-9A97-A77BFA9DC95A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleCalcApp", "ConsoleCalcApp\ConsoleCalcApp.csproj", "{C85D0970-AE70-4469-9B43-1947996B5BA0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C6044443-C898-4165-9A7D-10B43550DC22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6044443-C898-4165-9A7D-10B43550DC22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6044443-C898-4165-9A7D-10B43550DC22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6044443-C898-4165-9A7D-10B43550DC22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{709F2002-F551-4077-9A97-A77BFA9DC95A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{709F2002-F551-4077-9A97-A77BFA9DC95A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{709F2002-F551-4077-9A97-A77BFA9DC95A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{709F2002-F551-4077-9A97-A77BFA9DC95A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C85D0970-AE70-4469-9B43-1947996B5BA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C85D0970-AE70-4469-9B43-1947996B5BA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C85D0970-AE70-4469-9B43-1947996B5BA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C85D0970-AE70-4469-9B43-1947996B5BA0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

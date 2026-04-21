@@ -1,0 +1,14 @@
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\bin\Debug\net10.0\ConsoleCalcApp.exe
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\bin\Debug\net10.0\ConsoleCalcApp.deps.json
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\bin\Debug\net10.0\ConsoleCalcApp.runtimeconfig.json
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\bin\Debug\net10.0\ConsoleCalcApp.dll
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\bin\Debug\net10.0\ConsoleCalcApp.pdb
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\obj\Debug\net10.0\ConsoleCalcApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\obj\Debug\net10.0\ConsoleCalcApp.AssemblyInfoInputs.cache
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\obj\Debug\net10.0\ConsoleCalcApp.AssemblyInfo.cs
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\obj\Debug\net10.0\ConsoleCalcApp.csproj.CoreCompileInputs.cache
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\obj\Debug\net10.0\ConsoleCalcApp.dll
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\obj\Debug\net10.0\refint\ConsoleCalcApp.dll
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\obj\Debug\net10.0\ConsoleCalcApp.pdb
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\obj\Debug\net10.0\ConsoleCalcApp.genruntimeconfig.cache
+C:\Users\hoked\RiderProjects\CalcDevide\ConsoleCalcApp\obj\Debug\net10.0\ref\ConsoleCalcApp.dll
